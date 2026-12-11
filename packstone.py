@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
 """
-It'll all beokay - openstack-config edition.
+Solid as a packstone.
 
 Manage openstack-config environments, modelled on stackhpc/beokay:
 

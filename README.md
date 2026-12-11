@@ -1,7 +1,7 @@
-# Beokay OpenStack
+# Packstone
 
 An environment management tool for
-[openstack-config](https://github.com/stackhpc/openstack-config), modelled on
+[openstack-config](https://github.com/stackhpc/openstack-config), inspired by
 [Beokay](https://github.com/stackhpc/beokay).
 
 An openstack-config environment is comprised of a few parts:
@@ -14,12 +14,12 @@ An openstack-config environment is comprised of a few parts:
   [Ansible Galaxy](https://galaxy.ansible.com)
 
 Python upgrades and requirement bumps mean these environments regularly need
-remaking. `beokay-openstack.py` creates them in one command and rebuilds the
+remaking. `packstone.py` creates them in one command and rebuilds the
 virtual environment without touching the checkout.
 
 ## Usage
 
-`beokay-openstack.py` has no dependencies outside of the Python standard
+`packstone.py` has no dependencies outside of the Python standard
 library. It supports four subcommands:
 
 | Subcommand | Description |
@@ -29,8 +29,8 @@ library. It supports four subcommands:
 | `run` | Run a command in an openstack-config environment |
 | `destroy` | Destroy an openstack-config environment |
 
-The command provides help at the global level (`beokay-openstack.py -h`), and
-for each subcommand (`beokay-openstack.py <command> -h`).
+The command provides help at the global level (`packstone.py -h`), and
+for each subcommand (`packstone.py <command> -h`).
 
 ### Layout
 
@@ -47,7 +47,7 @@ for each subcommand (`beokay-openstack.py <command> -h`).
 Create an environment:
 
 ```console
-$ ./beokay-openstack.py create \
+$ ./packstone.py create \
     --base-path ~/envs/acme \
     --repo git@github.com:stackhpc/acme-openstack-config.git \
     --branch main \
@@ -67,20 +67,20 @@ $ tools/openstack-config -e prod
 Or run a single command without sourcing:
 
 ```console
-$ ./beokay-openstack.py run --base-path ~/envs/acme -- \
+$ ./packstone.py run --base-path ~/envs/acme -- \
     tools/openstack-config -e prod
 ```
 
 Rebuild the virtual environment, for example after a Python upgrade:
 
 ```console
-$ ./beokay-openstack.py rebuild --base-path ~/envs/acme --python python3.12
+$ ./packstone.py rebuild --base-path ~/envs/acme --python python3.12
 ```
 
 Destroy the environment:
 
 ```console
-$ ./beokay-openstack.py destroy --base-path ~/envs/acme
+$ ./packstone.py destroy --base-path ~/envs/acme
 ```
 
 ### Extra pip packages

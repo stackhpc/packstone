@@ -42,7 +42,7 @@ them as extra packages only to use the commands interactively.
 Pass them when creating or rebuilding an environment:
 
 ```console
-$ ./beokay-openstack.py rebuild --base-path ~/envs/acme \
+$ ./packstone.py rebuild --base-path ~/envs/acme \
     --pip-package python-octaviaclient \
     --pip-package python-designateclient
 ```
