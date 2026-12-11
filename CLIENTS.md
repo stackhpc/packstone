@@ -19,8 +19,8 @@ Other services need their own plugin, installed alongside it:
 
 | Service        | Package                    | Commands                     |
 |----------------|----------------------------|------------------------------|
-| CloudKitty †   | `python-cloudkittyclient`  | `rating`                     |
-| Magnum †       | `python-magnumclient`      | `coe`                        |
+| CloudKitty     | `python-cloudkittyclient`  | `rating`                     |
+| Magnum         | `python-magnumclient`      | `coe`                        |
 | Octavia        | `python-octaviaclient`     | `loadbalancer`               |
 | Designate      | `python-designateclient`   | `zone`, `recordset`          |
 | Heat           | `python-heatclient`        | `stack`                      |
@@ -32,10 +32,6 @@ Other services need their own plugin, installed alongside it:
 | Masakari       | `python-masakariclient`    | `segment`                    |
 | Trove          | `python-troveclient`       | `database`                   |
 | Neutron extras | `python-neutronclient`     | `bgp`, `firewall`, `vpn`     |
-
-† The openstack-config playbooks install these, along with `openstacksdk`
-and `python-openstackclient`, into their own `openstack-config-venv`. Add
-them as extra packages only to use the commands interactively.
 
 ## Adding plugins
 
