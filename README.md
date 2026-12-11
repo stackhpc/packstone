@@ -98,6 +98,10 @@ python-cloudkittyclient==5.0.0
 To change a pinned version, edit the existing line rather than passing
 `--pip-package` again, otherwise both versions are listed and pip will fail.
 
+See [CLIENTS.md](CLIENTS.md) for which OpenStack services need an extra client
+package, and which are installed automatically by the openstack-config
+playbooks.
+
 ### Environment script
 
 `openstack-config.sh` activates the virtual environment, enables `openstack`
